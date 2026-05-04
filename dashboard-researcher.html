@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Researcher Dashboard – Stackly BioTechnology</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body class="db-body">
+<header class="dbhdr">
+  <a href="index.html" class="nav-brand" id="rlogo">
+    <svg viewBox="0 0 48 48" fill="none" width="30" height="30"><circle cx="24" cy="24" r="22" stroke="#00e5c0" stroke-width="2"/><path d="M14 24 Q24 10 34 24 Q24 38 14 24Z" fill="#00e5c0" opacity="0.9"/><circle cx="24" cy="24" r="5" fill="#fff"/></svg>
+    <span>Stackly</span>
+  </a>
+  <nav class="dbtabs" id="rtabs">
+    <a href="#" class="dbt active"><i class="fas fa-th-large"></i><span>Overview</span></a>
+    <a href="#" class="dbt"><i class="fas fa-project-diagram"></i><span>Projects</span></a>
+    <a href="#" class="dbt"><i class="fas fa-dna"></i><span>Genomics</span></a>
+    <a href="#" class="dbt"><i class="fas fa-chart-line"></i><span>Analytics</span></a>
+    <a href="#" class="dbt"><i class="fas fa-book-open"></i><span>Publications</span></a>
+    <a href="#" class="dbt"><i class="fas fa-users"></i><span>Collaborators</span></a>
+    <a href="#" class="dbt"><i class="fas fa-flask"></i><span>Lab Protocols</span></a>
+    <a href="#" class="dbt"><i class="fas fa-cog"></i><span>Settings</span></a>
+  </nav>
+  <div class="dbright">
+    <div class="dbrole"><i class="fas fa-microscope"></i>Researcher</div>
+    <button class="dbib"><i class="fas fa-bell"></i><span class="dbdg">3</span></button>
+    <button class="dbib"><i class="fas fa-envelope"></i><span class="dbdg">7</span></button>
+    <div class="dbav">AK</div>
+    <button class="loutbtn" id="rlo"><i class="fas fa-sign-out-alt"></i>Logout</button>
+  </div>
+</header>
+<div class="dbcont">
+  <div class="kgrid">
+    <div class="kcard" style="--kc:#00e5c0"><div class="ki"><i class="fas fa-project-diagram"></i></div><div class="kinfo"><span class="kv">12</span><span class="kl">Active Projects</span></div><div class="kt up"><i class="fas fa-arrow-up"></i>2 this month</div></div>
+    <div class="kcard" style="--kc:#7c3aed"><div class="ki"><i class="fas fa-dna"></i></div><div class="kinfo"><span class="kv">4,872</span><span class="kl">Genomes Analysed</span></div><div class="kt up"><i class="fas fa-arrow-up"></i>+380 this week</div></div>
+    <div class="kcard" style="--kc:#f59e0b"><div class="ki"><i class="fas fa-book-open"></i></div><div class="kinfo"><span class="kv">8</span><span class="kl">Publications</span></div><div class="kt up"><i class="fas fa-arrow-up"></i>1 in review</div></div>
+    <div class="kcard" style="--kc:#ef4444"><div class="ki"><i class="fas fa-users"></i></div><div class="kinfo"><span class="kv">23</span><span class="kl">Collaborators</span></div><div class="kt up"><i class="fas fa-arrow-up"></i>+3 this month</div></div>
+  </div>
+  <div class="dbtwo">
+    <div class="dbcard">
+      <div class="dch"><h3>Active Research Projects</h3><a href="#">View All</a></div>
+      <div class="plist">
+        <div class="pi"><div class="pio" style="background:#00e5c015;color:#00e5c0"><i class="fas fa-dna"></i></div><div class="pinf"><b>GenomeAtlas – Phase III</b><span>22,500 / 25,000 samples processed</span><div class="pb"><div class="pbf" style="width:90%;background:#00e5c0"></div></div></div><span class="pst on">On Track</span></div>
+        <div class="pi"><div class="pio" style="background:#7c3aed15;color:#7c3aed"><i class="fas fa-robot"></i></div><div class="pinf"><b>AI Tumour Classifier v2</b><span>Model training – Epoch 142 / 200</span><div class="pb"><div class="pbf" style="width:71%;background:#7c3aed"></div></div></div><span class="pst ip">In Progress</span></div>
+        <div class="pi"><div class="pio" style="background:#f59e0b15;color:#f59e0b"><i class="fas fa-pills"></i></div><div class="pinf"><b>NovaTreat – Lead Optimisation</b><span>Compound screening – 6 / 20 leads validated</span><div class="pb"><div class="pbf" style="width:30%;background:#f59e0b"></div></div></div><span class="pst rv">Needs Review</span></div>
+        <div class="pi"><div class="pio" style="background:#10b98115;color:#10b981"><i class="fas fa-heartbeat"></i></div><div class="pinf"><b>Gut Microbiome Cohort Study</b><span>Patient enrolment – 410 / 600</span><div class="pb"><div class="pbf" style="width:68%;background:#10b981"></div></div></div><span class="pst ip">In Progress</span></div>
+      </div>
+    </div>
+    <div class="dbcard">
+      <div class="dch"><h3>Recent Activity</h3><a href="#">View All</a></div>
+      <div class="alist">
+        <div class="ai"><i class="fas fa-file-upload" style="color:#00e5c0"></i><div><b>Batch Upload Complete</b><span>1,200 WGS FASTQ files uploaded to GenomeAtlas</span><time>2 hours ago</time></div></div>
+        <div class="ai"><i class="fas fa-comment-dots" style="color:#7c3aed"></i><div><b>Peer Review Comment</b><span>Dr. Samuel Lee commented on CAR-T Paper Draft</span><time>5 hours ago</time></div></div>
+        <div class="ai"><i class="fas fa-check-circle" style="color:#10b981"></i><div><b>Protocol Approved</b><span>Microbiome Study Protocol approved by Ethics Committee</span><time>Yesterday</time></div></div>
+        <div class="ai"><i class="fas fa-calendar-check" style="color:#f59e0b"></i><div><b>Meeting Scheduled</b><span>Collaboration call with WHO South Asia team</span><time>2 days ago</time></div></div>
+        <div class="ai"><i class="fas fa-robot" style="color:#ef4444"></i><div><b>AI Model Alert</b><span>Validation accuracy dropped below threshold – review needed</span><time>3 days ago</time></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="dbcard">
+    <div class="dch"><h3>Genomics Pipeline Summary</h3><a href="#">View Reports</a></div>
+    <div class="gstats">
+      <div class="gs"><span class="gv" style="color:#00e5c0">1,248</span><span class="gl">In Queue</span></div>
+      <div class="gs"><span class="gv" style="color:#7c3aed">342</span><span class="gl">Processing</span></div>
+      <div class="gs"><span class="gv" style="color:#10b981">3,282</span><span class="gl">Completed Today</span></div>
+      <div class="gs"><span class="gv" style="color:#f59e0b">14</span><span class="gl">Quality Failures</span></div>
+      <div class="gs"><span class="gv" style="color:#ef4444">3</span><span class="gl">Urgent Reviews</span></div>
+    </div>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
